@@ -11,6 +11,7 @@ namespace Piwik\Plugins\RightToLeft;
 
 use Piwik\Container\StaticContainer;
 use Piwik\Plugin;
+use Piwik\ProxyHttp;
 use Piwik\Translation\Translator;
 
 /**
@@ -20,14 +21,36 @@ use Piwik\Translation\Translator;
  */
 class RightToLeft extends Plugin
 {
+    private const STYLESHEET_PARAMETER = 'rtl';
+
     public function registerEvents()
     {
         return [
+            'Request.dispatch' => 'serveStylesheet',
             'Request.dispatch.end' => 'renderRightToLeft',
             'Template.afterEventsReport' => 'renderOpenmostCommunicationAfterEvents',
             'Widget.filterWidgets' => 'addOpenmostCommunicationWidgets',
             'Template.beforeContent' => 'renderOpenmostCommunication',
         ];
+    }
+
+    /**
+     * The mirrored stylesheet is served on the core stylesheet URL with rtl=1 rather than by a controller of
+     * this plugin: Matomo lets the Proxy module through every gate (two-factor authentication pending,
+     * forced login, password confirmation), so the pages behind those gates are mirrored too.
+     */
+    public function serveStylesheet(&$module, &$action, $parameters = [])
+    {
+        if ($module !== 'Proxy' || $action !== 'getCss') {
+            return;
+        }
+
+        if (\Piwik\Request::fromRequest()->getStringParameter(self::STYLESHEET_PARAMETER, '') !== '1') {
+            return;
+        }
+
+        ProxyHttp::serverStaticFile(self::makeStylesheet()->getFile(), 'text/css');
+        exit;
     }
 
     /**
@@ -44,7 +67,7 @@ class RightToLeft extends Plugin
             return;
         }
 
-        $url = 'index.php?module=RightToLeft&action=getCss&cb=' . self::makeStylesheet()->getCacheBuster();
+        $url = 'index.php?module=Proxy&action=getCss&' . self::STYLESHEET_PARAMETER . '=1&cb=' . self::makeStylesheet()->getCacheBuster();
         $result = (new HtmlRewriter())->rewrite($result, $url);
     }
 
