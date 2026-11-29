@@ -12,6 +12,7 @@ Matomo is translated into Arabic, Persian, Hebrew, Urdu and Dhivehi, but its int
 - **Whole interface**: menus, dashboard, reports, data tables, forms, modals, Tag Manager and the screens of third party plugins and themes are mirrored, as the plugin mirrors the stylesheet Matomo compiles from every activated plugin.
 - **Kept left to right where it should be**: code, tracking snippets, URLs, e-mail addresses, charts and maps keep their reading direction. Arrows and chevrons point the reading way.
 - **No flash, no JavaScript**: the page is served right to left by the server, it never paints left to right first.
+- **Ready for native support**: when a Matomo release lays out right-to-left languages itself, the plugin steps aside on its own.
 - **Purely visual**: no change to tracking, data or reports.
 
 ### Requirements

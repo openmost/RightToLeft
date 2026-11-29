@@ -27,3 +27,7 @@ Run `./console core:clear-caches` on the server, or empty `tmp/assets/`. The mir
 __Does it change my data?__
 
 No. The plugin only changes how the interface is displayed.
+
+__What happens when Matomo supports right-to-left languages natively?__
+
+Right To Left steps aside on its own: as soon as Matomo declares the direction of its pages itself, the plugin leaves them untouched, so the interface is never mirrored twice. You can then deactivate the plugin.

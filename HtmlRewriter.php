@@ -19,23 +19,17 @@ class HtmlRewriter
 {
     public function rewrite(string $html, string $rtlStylesheetUrl): string
     {
-        if (stripos($html, '<html') === false) {
+        if (!preg_match('/<html\b([^>]*)>/i', $html, $root)) {
             return $html;
         }
 
-        $html = (string) preg_replace_callback(
-            '/<html\b([^>]*)>/i',
-            static function (array $match): string {
-                if (preg_match('/\sdir\s*=/i', $match[1])) {
-                    $attributes = (string) preg_replace('/\sdir\s*=\s*("[^"]*"|\'[^\']*\'|[^\s>]+)/i', ' dir="rtl"', $match[1]);
-                    return '<html' . $attributes . '>';
-                }
+        // A page that already declares its direction comes from a Matomo version with native right-to-left
+        // support: its own stylesheet is already right, mirroring it again would turn it back
+        if (preg_match('/\sdir\s*=/i', $root[1])) {
+            return $html;
+        }
 
-                return '<html dir="rtl"' . $match[1] . '>';
-            },
-            $html,
-            1
-        );
+        $html = (string) preg_replace('/<html\b/i', '<html dir="rtl"', $html, 1);
 
         // Matomo appends its cache buster to the core URL when rendering, escaped or not (&cb= / &amp;cb=)
         return (string) preg_replace(
