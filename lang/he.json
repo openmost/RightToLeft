@@ -1,6 +1,9 @@
 {
     "OpenmostCommunication": {
         "Dismiss": "סגירה",
+        "Matomo6Title": "Matomo 6 כבר כאן",
+        "Matomo6Body": "שדרוג עכשיו פשוט יותר מהשלמת פערים בעוד כמה חודשים: תכונות חדשות ושיפורי אבטחה מגיעים קודם ל-Matomo 6, ואנחנו מעבירים אתכם אליו כשהדוחות והמעקב שלכם נשמרים במלואם.",
+        "Matomo6Cta": "תכננו את השדרוג שלי ל-Matomo 6",
         "WidgetName": "Openmost: טיפים וחדשות",
         "AIChatbotsTitle": "צריכים עזרה בהגדרת המעקב אחר צ'אטבוטים של בינה מלאכותית?",
         "AIChatbotsBody": "Openmost יכולה להגדיר עבורכם את המעקב אחר צ'אטבוטים של בינה מלאכותית, ב-Matomo On-Premise או ב-Cloud.",

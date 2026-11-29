@@ -16,8 +16,8 @@ Matomo is translated into Arabic, Persian, Hebrew, Urdu and Dhivehi, but its int
 
 ### Requirements
 
-- Matomo 6 (`>=6.0.0-b1,<7.0.0-b1`), PHP 8.1 or higher.
-- On Matomo 5, install Right To Left 5.x instead.
+- Matomo 5 (`>=5.0.0,<6.0.0-b1`).
+- On Matomo 6, install Right To Left 6.x instead.
 
 ### Installation / Configuration
 

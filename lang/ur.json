@@ -1,6 +1,9 @@
 {
     "OpenmostCommunication": {
         "Dismiss": "بند کریں",
+        "Matomo6Title": "Matomo 6 آ گیا ہے",
+        "Matomo6Body": "ابھی اپ گریڈ کرنا چند مہینوں بعد پیچھے رہ جانے کی تلافی سے آسان ہے: نئی خصوصیات اور سیکیورٹی بہتریاں پہلے Matomo 6 پر آتی ہیں، اور ہم آپ کی رپورٹس اور ٹریکنگ کو برقرار رکھتے ہوئے آپ کو وہاں منتقل کرتے ہیں۔",
+        "Matomo6Cta": "میرے Matomo 6 اپ گریڈ کی منصوبہ بندی کریں",
         "WidgetName": "Openmost: مشورے اور خبریں",
         "AIChatbotsTitle": "کیا AI چیٹ بوٹس کی ٹریکنگ سیٹ اپ کرنے میں مدد چاہیے؟",
         "AIChatbotsBody": "Openmost آپ کے لیے Matomo On-Premise یا Cloud پر AI چیٹ بوٹس کی ٹریکنگ ترتیب دے سکتا ہے۔",
