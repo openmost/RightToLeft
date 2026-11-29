@@ -28,6 +28,13 @@ html[dir="rtl"] input[type="email"] {
     text-align: left;
 }
 
+/* Metric cells hold bare numbers: without a direction of their own the minus sign of -23 or -95.8% is
+   rendered at the end. Each cell takes the direction of its content, aligned like the other cells. */
+html[dir="rtl"] td.column {
+    unicode-bidi: plaintext;
+    text-align: right;
+}
+
 /* Arrows and chevrons point the reading way: "next" points left, "back" points right */
 html[dir="rtl"] [class*="icon-arrow-left"]::before,
 html[dir="rtl"] [class*="icon-arrow-right"]::before,
