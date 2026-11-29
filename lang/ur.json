@@ -1,0 +1,16 @@
+{
+    "OpenmostCommunication": {
+        "Dismiss": "بند کریں",
+        "WidgetName": "Openmost: مشورے اور خبریں",
+        "AIChatbotsTitle": "کیا AI چیٹ بوٹس کی ٹریکنگ سیٹ اپ کرنے میں مدد چاہیے؟",
+        "AIChatbotsBody": "Openmost آپ کے لیے Matomo On-Premise یا Cloud پر AI چیٹ بوٹس کی ٹریکنگ ترتیب دے سکتا ہے۔",
+        "AIChatbotsCta": "میرے لیے سیٹ اپ کریں",
+        "TrackingPlanTitle": "ایونٹس کو دستی طور پر ترتیب دینا ضروری ہے",
+        "TrackingPlanBody": "ایونٹس کلکس، ڈاؤن لوڈز، فارم جمع کرانے یا ویڈیو چلانے کی پیمائش کرتے ہیں، بشرطیکہ انہیں ٹریک کیا جائے۔ Matomo کے سرکاری Implementation Partner کے طور پر، Openmost آپ کی سائٹ کے مطابق ٹریکنگ پلان تیار اور نافذ کرتا ہے۔",
+        "TrackingPlanCta": "میرا ٹریکنگ پلان بنائیں",
+        "EventsEnhancedLink": "Events Enhanced کے ساتھ اپنے ایونٹس سے زیادہ فائدہ اٹھائیں",
+        "EcommerceEnhancedTitle": "نیا: Matomo کے لیے Ecommerce Enhanced",
+        "EcommerceEnhancedBody": "Ecommerce Enhanced مصنوعات، برانڈز، پروموشنز، کوپنز، چیک آؤٹ فنلز اور خریداروں پر نئی رپورٹس کے ساتھ Matomo کی ای کامرس خصوصیات کو بہت وسعت دیتا ہے۔ یہ کسی خاص ڈویلپمنٹ کے بغیر آپ کے آن لائن اسٹور میں آسانی سے فٹ ہو جاتا ہے۔ Openmost کا مفت پلگ ان۔",
+        "EcommerceEnhancedCta": "Ecommerce Enhanced دریافت کریں"
+    }
+}

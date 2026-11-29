@@ -1,0 +1,68 @@
+/* RightToLeft overrides, appended after the mirrored Matomo stylesheet */
+
+/* Content that stays left to right inside a right-to-left page: code, URLs, e-mails, charts and maps */
+html[dir="rtl"] pre,
+html[dir="rtl"] code,
+html[dir="rtl"] kbd,
+html[dir="rtl"] samp,
+html[dir="rtl"] .CodeMirror,
+html[dir="rtl"] .monaco-editor,
+html[dir="rtl"] input[type="url"],
+html[dir="rtl"] input[type="email"],
+html[dir="rtl"] .jqplot-target,
+html[dir="rtl"] .jqplot-graph,
+html[dir="rtl"] .piwik-graph,
+html[dir="rtl"] .sparkline,
+html[dir="rtl"] .UserCountryMap_map,
+html[dir="rtl"] .RealTimeMap_map,
+html[dir="rtl"] .bar-graph-colors,
+html[dir="rtl"] .tracking-code-example {
+    direction: ltr;
+}
+
+html[dir="rtl"] pre,
+html[dir="rtl"] code,
+html[dir="rtl"] .CodeMirror,
+html[dir="rtl"] input[type="url"],
+html[dir="rtl"] input[type="email"] {
+    text-align: left;
+}
+
+/* Arrows and chevrons point the reading way: "next" points left, "back" points right */
+html[dir="rtl"] [class*="icon-arrow-left"]::before,
+html[dir="rtl"] [class*="icon-arrow-right"]::before,
+html[dir="rtl"] .icon-chevron-left::before,
+html[dir="rtl"] .icon-chevron-right::before {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+/* Openmost banners carry their own inline style, mirrored here */
+html[dir="rtl"] .openmostCommunicationBanner {
+    padding: 24px 28px 24px 64px;
+    text-align: right;
+}
+
+html[dir="rtl"] .openmostCommunicationBanner button.openmostCommunicationBanner__dismiss {
+    right: auto;
+    left: 12px;
+}
+
+html[dir="rtl"] .openmostCommunicationBanner__grid {
+    -webkit-mask-image: linear-gradient(to right, #000, transparent 60%);
+    mask-image: linear-gradient(to right, #000, transparent 60%);
+}
+
+html[dir="rtl"] .openmostCommunicationBanner__cta .openmostCommunicationBanner__icon {
+    transform: scaleX(-1);
+}
+
+html[dir="rtl"] .openmostCommunicationBanner__cta:hover .openmostCommunicationBanner__icon {
+    transform: scaleX(-1) translateX(2px);
+}
+
+@media (max-width: 749px) {
+    html[dir="rtl"] .openmostCommunicationBanner {
+        padding: 20px 20px 20px 56px;
+    }
+}

@@ -1,0 +1,33 @@
+{
+    "name": "RightToLeft",
+    "description": "Right-to-left Matomo interface for Arabic, Persian, Hebrew, Urdu and every RTL language, applied per user.",
+    "version": "6.0.0",
+    "require": {
+        "php": ">=8.1.0",
+        "matomo": ">=6.0.0-b1,<7.0.0-b1"
+    },
+    "authors": [
+        {
+            "name": "Openmost",
+            "email": "ronan@openmost.com",
+            "homepage": "https://openmost.com"
+        }
+    ],
+    "support": {
+        "email": "ronan@openmost.com",
+        "issues": "https://github.com/openmost/RightToLeft/issues",
+        "source": "https://github.com/openmost/RightToLeft"
+    },
+    "homepage": "https://openmost.com/matomo/extensions/right-to-left",
+    "license": "GPL v3+",
+    "keywords": [
+        "rtl",
+        "right-to-left",
+        "arabic",
+        "persian",
+        "hebrew",
+        "urdu",
+        "language",
+        "accessibility"
+    ]
+}

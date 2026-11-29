@@ -1,0 +1,16 @@
+{
+    "OpenmostCommunication": {
+        "Dismiss": "סגירה",
+        "WidgetName": "Openmost: טיפים וחדשות",
+        "AIChatbotsTitle": "צריכים עזרה בהגדרת המעקב אחר צ'אטבוטים של בינה מלאכותית?",
+        "AIChatbotsBody": "Openmost יכולה להגדיר עבורכם את המעקב אחר צ'אטבוטים של בינה מלאכותית, ב-Matomo On-Premise או ב-Cloud.",
+        "AIChatbotsCta": "הגדירו את זה עבורי",
+        "TrackingPlanTitle": "יש להגדיר אירועים באופן ידני",
+        "TrackingPlanBody": "אירועים מודדים קליקים, הורדות, שליחת טפסים או צפייה בסרטונים, בתנאי שהם נמדדים. כשותפה רשמית ליישום Matomo (Implementation Partner), Openmost מתכננת ומיישמת תוכנית מעקב המותאמת לאתר שלכם.",
+        "TrackingPlanCta": "בנו את תוכנית המעקב שלי",
+        "EventsEnhancedLink": "הפיקו יותר מהאירועים שלכם עם Events Enhanced",
+        "EcommerceEnhancedTitle": "חדש: Ecommerce Enhanced עבור Matomo",
+        "EcommerceEnhancedBody": "Ecommerce Enhanced מרחיב משמעותית את יכולות המסחר המקוון של Matomo, עם דוחות חדשים על מוצרים, מותגים, מבצעים, קופונים, משפכי תשלום וקונים. הוא משתלב בקלות בחנות המקוונת שלכם, ללא פיתוח ייעודי. תוסף חינמי מאת Openmost.",
+        "EcommerceEnhancedCta": "גלו את Ecommerce Enhanced"
+    }
+}

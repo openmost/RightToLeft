@@ -1,0 +1,16 @@
+{
+    "OpenmostCommunication": {
+        "Dismiss": "بستن",
+        "WidgetName": "Openmost: نکته‌ها و اخبار",
+        "AIChatbotsTitle": "برای راه‌اندازی ردیابی چت‌بات‌های هوش مصنوعی کمک می‌خواهید؟",
+        "AIChatbotsBody": "Openmost می‌تواند ردیابی چت‌بات‌های هوش مصنوعی را برای شما روی Matomo On-Premise یا Cloud پیکربندی کند.",
+        "AIChatbotsCta": "برایم راه‌اندازی کنید",
+        "TrackingPlanTitle": "رویدادها باید به‌صورت دستی پیکربندی شوند",
+        "TrackingPlanBody": "رویدادها کلیک‌ها، دانلودها، ارسال فرم‌ها یا پخش ویدیو را می‌سنجند، به شرط آنکه ردیابی شوند. Openmost به‌عنوان شریک رسمی پیاده‌سازی Matomo (Implementation Partner)، برنامه ردیابی متناسب با سایت شما را طراحی و پیاده‌سازی می‌کند.",
+        "TrackingPlanCta": "برنامه ردیابی من را بسازید",
+        "EventsEnhancedLink": "با Events Enhanced از رویدادهای خود بیشتر بهره ببرید",
+        "EcommerceEnhancedTitle": "جدید: Ecommerce Enhanced برای Matomo",
+        "EcommerceEnhancedBody": "Ecommerce Enhanced قابلیت‌های تجارت الکترونیک Matomo را با گزارش‌های جدید درباره محصولات، برندها، تخفیف‌ها، کوپن‌ها، قیف‌های پرداخت و خریداران به‌طور چشمگیری گسترش می‌دهد. بدون توسعه خاص، به‌راحتی با فروشگاه آنلاین شما سازگار می‌شود. افزونه رایگان از Openmost.",
+        "EcommerceEnhancedCta": "Ecommerce Enhanced را کشف کنید"
+    }
+}
