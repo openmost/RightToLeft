@@ -46,11 +46,23 @@ class HtmlRewriterTest extends TestCase
         $this->assertStringNotContainsString('module=Proxy', $result);
     }
 
-    public function testReplacesAnExistingDirection(): void
+    /**
+     * @dataProvider getPagesWithNativeDirection
+     */
+    public function testStepsAsideWhenMatomoSetsTheDirectionItself(string $html): void
     {
-        $result = (new HtmlRewriter())->rewrite('<html lang="he" dir="ltr"><body></body></html>', self::RTL_URL);
+        $this->assertSame($html, (new HtmlRewriter())->rewrite($html, self::RTL_URL));
+    }
 
-        $this->assertSame('<html lang="he" dir="rtl"><body></body></html>', $result);
+    public function getPagesWithNativeDirection(): array
+    {
+        $link = '<link rel="stylesheet" type="text/css" href="index.php?module=Proxy&amp;action=getCss&amp;cb=1" />';
+
+        return [
+            'native rtl' => ['<html lang="ar" dir="rtl"><head>' . $link . '</head></html>'],
+            'native ltr' => ['<html lang="he" dir="ltr"><head>' . $link . '</head></html>'],
+            'single quotes' => ["<html lang='fa' dir='rtl'><head>" . $link . '</head></html>'],
+        ];
     }
 
     public function testOnlyTheRootElementIsChanged(): void
