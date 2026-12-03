@@ -1,7 +1,7 @@
 {
     "name": "RightToLeft",
     "description": "Right-to-left Matomo interface for Arabic, Persian, Hebrew, Urdu and every RTL language, applied per user.",
-    "version": "5.0.0",
+    "version": "5.0.1",
     "require": {
         "matomo": ">=5.0.0,<6.0.0-b1"
     },

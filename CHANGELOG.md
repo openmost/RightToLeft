@@ -1,5 +1,9 @@
 # Changelog
 
+## v5.0.1
+
+- Documentation tab on the Marketplace: how the direction is chosen, languages covered, what is mirrored, third party plugins and troubleshooting.
+
 ## v5.0.0
 
 - First release: the Matomo interface is mirrored from right to left for every user whose language is written right to left (Arabic, Persian, Hebrew, Urdu, Dhivehi and more), per user, with no settings.
